@@ -33,7 +33,9 @@ def ensure_sqlite_columns() -> None:
 
 
 Base.metadata.create_all(bind=engine)
-ensure_sqlite_columns()
+
+if engine.dialect.name == "sqlite":
+    ensure_sqlite_columns()
 
 app = FastAPI(
     title="ExamIQ API",
