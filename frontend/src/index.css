@@ -1,0 +1,112 @@
+@import url(
+  "https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800;900&display=swap"
+);
+
+:root {
+  font-family: "Nunito", sans-serif;
+
+  /* Cute Pastel Claymorphic Palette (from Dashboard Reference) */
+  --lavender: #9d8de8;
+  --lavender-dark: #7d6be0;
+  --lavender-light: #b9a6f2;
+  --lavender-soft: #efe4fa;
+  --peach-pink: #fad2d8;
+  --coral-pink: #f087a0;
+  --butter-yellow: #fff3d6;
+  --gold-accent: #f5b951;
+  --sky-blue: #e4eefc;
+  --blue-accent: #7baeeb;
+  --mint-green: #9bd47e;
+
+  /* Semantic Aliases */
+  --primary: #8e79e8;
+  --primary-dark: #735ed8;
+  --primary-soft: #b9a6f2;
+  --primary-light: #efe4fa;
+  --accent: #f087a0;
+
+  /* Surfaces */
+  --page-bg: #f1e9f7;
+  --shell-bg: #faf6f9;
+  --card-bg: #ffffff;
+  --sidebar-bg: linear-gradient(180deg, #9f8feb 0%, #8a78df 100%);
+
+  /* Typography (High-Contrast Readable Plum) */
+  --text-primary: #231942;
+  --text-secondary: #3f345c;
+  --text-muted: #5e527a;
+
+  /* Borders & 3D Claymorphic Shadows */
+  --border-soft: rgba(141, 123, 224, 0.12);
+  --shadow-clay:
+    0 12px 26px rgba(105, 86, 168, 0.09),
+    0 4px 10px rgba(105, 86, 168, 0.05),
+    inset 0 3px 6px rgba(255, 255, 255, 0.92);
+  --shadow-clay-sm:
+    0 8px 18px rgba(105, 86, 168, 0.08),
+    inset 0 2px 4px rgba(255, 255, 255, 0.88);
+  --shadow-clay-hover:
+    0 16px 34px rgba(105, 86, 168, 0.15),
+    0 6px 14px rgba(105, 86, 168, 0.08),
+    inset 0 3px 6px rgba(255, 255, 255, 0.96);
+  --shadow-button:
+    0 8px 18px rgba(125, 107, 224, 0.28),
+    inset 0 2px 3px rgba(255, 255, 255, 0.35);
+
+  /* Shapes */
+  --radius-shell: 34px;
+  --radius-card: 24px;
+  --radius-small: 16px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --transition: 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  color: var(--text-primary);
+  background: linear-gradient(135deg, #efe7f6 0%, #f6eff9 50%, #ede3f5 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: "Nunito", sans-serif;
+  background: linear-gradient(135deg, #f3dcf0 0%, #e4eefc 35%, #fde3df 70%, #fff3d6 100%);
+  background-size: 240% 240%;
+  animation: pinterestAura 16s ease infinite;
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes pinterestAura {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+button {
+  font: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+::selection {
+  background: var(--lavender);
+  color: #ffffff;
+}
